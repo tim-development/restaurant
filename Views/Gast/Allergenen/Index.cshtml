@@ -1,0 +1,42 @@
+@model List<VlammendVarkenBackend.Models.ViewModels.AllergeenViewModel>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Allergenen Filter</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+</head>
+<body class="bg-gray-50 flex items-center justify-center min-h-screen p-4 font-sans">
+  <main class="w-full max-w-6xl bg-white rounded-xl shadow-lg p-6 md:p-8 space-y-8">
+    <h1 class="text-3xl font-bold text-gray-900 text-center">Allergenen</h1>
+    <section class="overflow-x-auto">
+      <table class="min-w-full table-auto border border-gray-200 rounded-lg overflow-hidden">
+        <thead class="bg-gray-100 text-sm text-gray-600 uppercase text-left">
+          <tr>
+            <th class="px-4 py-3 w-24">Symbool</th>
+            <th class="px-4 py-3">Beschrijving</th>
+          </tr>
+        </thead>
+        <tbody class="text-sm text-gray-700 divide-y divide-gray-200">
+          @foreach (var allergen in Model)
+          {
+            <tr>
+              <td class="px-4 py-3 font-semibold text-center">@allergen.Symbool</td>
+              <td class="px-4 py-3">@allergen.Beschrijving</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </section>
+    <nav class="flex flex-col md:flex-row gap-4 pt-4 border-t border-gray-200">
+      <a href="javascript:history.back()" class="w-full md:w-auto flex items-center justify-center font-bold py-3 px-4 rounded-lg transition duration-300 bg-gray-200 hover:bg-gray-300 text-gray-800">
+        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+        </svg>
+        Terug naar vorige stap
+      </a>
+    </nav>
+  </main>
+</body>

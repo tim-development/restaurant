@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "69tVRmCUmbwIMBNcvNRElesGRSVInc+UmRxlfRiIycw=",
+  "Source": "VlammendVarkenBackend",
+  "BasePath": "_content/VlammendVarkenBackend",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "VlammendVarkenBackend/wwwroot",
+      "Source": "VlammendVarkenBackend",
+      "ContentRoot": "/Users/deepsilver/Desktop/VlammendVarkenBackend/wwwroot/",
+      "BasePath": "_content/VlammendVarkenBackend",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/Users/deepsilver/Desktop/VlammendVarkenBackend/wwwroot/js/script.js",
+      "SourceId": "VlammendVarkenBackend",
+      "SourceType": "Discovered",
+      "ContentRoot": "/Users/deepsilver/Desktop/VlammendVarkenBackend/wwwroot/",
+      "BasePath": "_content/VlammendVarkenBackend",
+      "RelativePath": "js/script.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/js/script.js"
+    }
+  ]
+}
